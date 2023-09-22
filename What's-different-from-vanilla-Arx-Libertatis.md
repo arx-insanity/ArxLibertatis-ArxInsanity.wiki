@@ -17,5 +17,7 @@
 
 ## Changes in the save format
 
+These changes make insanity's save files incompatible with vanilla Arx or even previous insanity versions when a new line is added to this list
+
 - 6 additional precast spell slots for the player
 - every Entity has 2 numbers stored for separate buy and sell prices instead of the single price field

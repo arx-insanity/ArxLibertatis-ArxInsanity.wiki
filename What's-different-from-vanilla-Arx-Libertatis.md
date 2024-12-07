@@ -14,6 +14,7 @@
 - raised the number of player face skins from `4` (`0..3`) to `10` (`0..9`) -- changed the internal id of the cheat face from `4` to `10`
 - added `^buyprice` and `^sellprice` script variables for reading an entity's prices for buying and selling. `^price` only reads the buying price.
 - added `setbuyprice` and `setsellprice` to set the buying and selling prices of an entity. `setprice` from the original set of commands sets both prices to the same value.
+- replaced hardcoded dimensions and positions for HUD elements with some dynamic calculation allowing larger images to be used
 
 ## Changes in the save format
 
@@ -21,3 +22,7 @@ These changes make insanity's save files incompatible with vanilla Arx or even p
 
 - 6 additional precast spell slots for the player
 - every Entity has 2 numbers stored for separate buy and sell prices instead of the single price field
+
+## Credits
+
+Capalin - who made a lot of research and the original set of fixes for the insanity demo using Arx Libertatis 1.21 as the base
